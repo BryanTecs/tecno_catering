@@ -12,7 +12,7 @@ Em desenvolvimento.
 
 ## Tecnologias Utilizadas
 
-* Java (Ant, Swing e JDBC);
+* Java (Maven, Swing e Hibernate);
 * Banco de dados relacional (SGBD MySQL).
 
 ## Equipe
